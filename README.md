@@ -165,6 +165,12 @@ The list below is sorted in descending order by **GitHub Stars_Count**:
 - **Key Features:** Self-learning routing layer across 10+ providers with trust tiers, circuit breakers, budget caps, and post-model data redaction.
 - **Best For:** Systems prioritizing security boundaries, audit traces, and adaptive multi-provider fallbacks.
 
+### 16. 🧩 [ai-panel](https://github.com/ai-dashboad/ai-panel) [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)
+- **GitHub:** `ai-dashboad/ai-panel` | **License:** MIT
+- **Architecture:** Self-hosted AI API gateway and token relay written in Go (Kratos) with a React console, deployable with Docker.
+- **Key Features:** OpenAI and Anthropic compatibility with cross-protocol conversion, multi-upstream key pools with automatic failover, per-model, per-group, and per-customer usage multipliers with prepaid balance billing, and per-key RPM/TPM rate limits.
+- **Best For:** Teams that want to run their own LLM gateway and issue metered API keys to users or customers.
+
 ---
 
 ## 🏗️ Architectural Guide: Key Routing Paradigms
